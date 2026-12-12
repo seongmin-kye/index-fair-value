@@ -1,133 +1,133 @@
 [
 [
-"NVDA",
-"NVIDIA Corp",
-8.15
-],
-[
 "AAPL",
 "Apple Inc",
-7.92
+8.59
+],
+[
+"NVDA",
+"NVIDIA Corp",
+6.33
 ],
 [
 "MSFT",
 "Microsoft Corp",
-6.33
+5.93
 ],
 [
 "AMZN",
 "Amazon.com Inc",
-4.42
+4.75
 ],
 [
 "MU",
 "Micron Technology Inc",
-4.36
-],
-[
-"AMD",
-"Advanced Micro Devices Inc",
-3.57
+3.82
 ],
 [
 "TSLA",
 "Tesla Inc",
-3.42
+3.74
+],
+[
+"AMD",
+"Advanced Micro Devices Inc",
+3.5
 ],
 [
 "META",
 "Meta Platforms Inc",
-3.02
-],
-[
-"WMT",
-"Walmart Inc",
-2.74
-],
-[
-"SPCX",
-"Space Exploration Technologies Corp",
-2.74
+3.23
 ],
 [
 "GOOGL",
 "Alphabet Inc",
-2.69
+2.95
 ],
 [
-"AVGO",
-"Broadcom Inc",
-2.58
+"WMT",
+"Walmart Inc",
+2.87
 ],
 [
 "GOOG",
 "Alphabet Inc",
-2.52
+2.75
+],
+[
+"AVGO",
+"Broadcom Inc",
+2.73
+],
+[
+"SPCX",
+"Space Exploration Technologies Corp",
+2.73
 ],
 [
 "COST",
 "Costco Wholesale Corp",
-2.04
-],
-[
-"CSCO",
-"Cisco Systems Inc",
-1.83
+2.27
 ],
 [
 "PLTR",
 "Palantir Technologies Inc",
-1.82
+1.92
+],
+[
+"CSCO",
+"Cisco Systems Inc",
+1.85
 ],
 [
 "INTC",
 "Intel Corp",
-1.44
-],
-[
-"AMAT",
-"Applied Materials Inc",
-1.37
-],
-[
-"LRCX",
-"Lam Research Corp",
-1.3
-],
-[
-"TXN",
-"Texas Instruments Inc",
-1.3
+1.52
 ],
 [
 "PANW",
 "Palo Alto Networks Inc",
-1.29
+1.5
+],
+[
+"AMAT",
+"Applied Materials Inc",
+1.27
+],
+[
+"TXN",
+"Texas Instruments Inc",
+1.25
+],
+[
+"LRCX",
+"Lam Research Corp",
+1.2
 ],
 [
 "NFLX",
 "Netflix Inc",
-1.19
-],
-[
-"CRWD",
-"Crowdstrike Holdings Inc",
-1.13
+1.18
 ],
 [
 "AMGN",
 "Amgen Inc",
-1.13
+1.17
 ],
 [
 "LIN",
 "Linde PLC",
-1.07
+1.12
+],
+[
+"CRWD",
+"Crowdstrike Holdings Inc",
+1.1
 ],
 [
 "GILD",
 "Gilead Sciences Inc",
-0.94
+1.0
 ],
 [
 "KLAC",
@@ -135,49 +135,39 @@
 0.92
 ],
 [
-"ADI",
-"Analog Devices Inc",
-0.92
-],
-[
 "PEP",
 "PepsiCo Inc",
+0.89
+],
+[
+"TMUS",
+"T-Mobile US Inc",
 0.85
 ],
 [
 "QCOM",
 "QUALCOMM Inc",
-0.78
+0.83
+],
+[
+"ADI",
+"Analog Devices Inc",
+0.83
 ],
 [
 "SHOP",
 "Shopify Inc",
-0.78
-],
-[
-"TMUS",
-"T-Mobile US Inc",
-0.75
-],
-[
-"SNDK",
-"Sandisk Corp",
-0.74
+0.79
 ],
 [
 "ISRG",
 "Intuitive Surgical Inc",
-0.7
+0.68
 ],
 [
 "MRVL",
 "Marvell Technology Inc",
-0.68
-],
-[
-"ASML",
-"ASML Holding NV",
-0.66
+0.62
 ],
 [
 "STX",
@@ -190,44 +180,64 @@
 0.61
 ],
 [
-"WDC",
-"Western Digital Corp",
-0.57
+"APP",
+"AppLovin Corp",
+0.6
+],
+[
+"ASML",
+"ASML Holding NV",
+0.58
 ],
 [
 "SBUX",
 "Starbucks Corp",
-0.54
+0.58
 ],
 [
 "ADP",
 "Automatic Data Processing Inc",
-0.53
+0.57
 ],
 [
-"BKNG",
-"Booking Holdings Inc",
-0.53
+"WDC",
+"Western Digital Corp",
+0.56
 ],
 [
 "MAR",
 "Marriott International Inc/MD",
-0.49
+0.52
 ],
 [
-"ADBE",
-"Adobe Inc",
-0.44
+"BKNG",
+"Booking Holdings Inc",
+0.52
+],
+[
+"SNDK",
+"Sandisk Corp",
+0.51
+],
+[
+"FTNT",
+"Fortinet Inc",
+0.49
 ],
 [
 "REGN",
 "Regeneron Pharmaceuticals Inc",
-0.44
+0.46
 ],
 [
-"INTU",
-"Intuit Inc",
-0.43
+"CSX",
+"CSX Corp",
+0.45
+],
+[
+"MRNA",
+"Moderna Inc",
+0.44
 ],
 [
 "CEG",
@@ -235,29 +245,19 @@
 0.42
 ],
 [
-"FTNT",
-"Fortinet Inc",
+"CTAS",
+"Cintas Corp",
 0.42
 ],
 [
-"MNST",
-"Monster Beverage Corp",
+"CMCSA",
+"Comcast Corp",
 0.42
 ],
 [
-"CSX",
-"CSX Corp",
-0.42
-],
-[
-"MRNA",
-"Moderna Inc",
+"ADBE",
+"Adobe Inc",
 0.41
-],
-[
-"ARM",
-"ARM Holdings PLC",
-0.4
 ],
 [
 "CDNS",
@@ -265,58 +265,53 @@
 0.4
 ],
 [
-"SNPS",
-"Synopsys Inc",
-0.4
-],
-[
-"CTAS",
-"Cintas Corp",
-0.4
-],
-[
 "MDLZ",
 "Mondelez International Inc",
-0.38
+0.39
 ],
 [
-"CMCSA",
-"Comcast Corp",
+"SNPS",
+"Synopsys Inc",
+0.39
+],
+[
+"MNST",
+"Monster Beverage Corp",
 0.38
 ],
 [
 "MELI",
 "MercadoLibre Inc",
-0.38
+0.36
 ],
 [
-"ROST",
-"Ross Stores Inc",
-0.34
+"ABNB",
+"Airbnb Inc",
+0.36
 ],
 [
-"APP",
-"AppLovin Corp",
+"ARM",
+"ARM Holdings PLC",
+0.36
+],
+[
+"INTU",
+"Intuit Inc",
+0.35
+],
+[
+"ORLY",
+"O'Reilly Automotive Inc",
+0.35
+],
+[
+"HON",
+"Honeywell International Inc",
 0.34
 ],
 [
 "DASH",
 "DoorDash Inc",
-0.34
-],
-[
-"DDOG",
-"Datadog Inc",
-0.33
-],
-[
-"ORLY",
-"O'Reilly Automotive Inc",
-0.33
-],
-[
-"HON",
-"Honeywell International Inc",
 0.32
 ],
 [
@@ -325,43 +320,53 @@
 0.32
 ],
 [
-"ABNB",
-"Airbnb Inc",
+"MPWR",
+"Monolithic Power Systems Inc",
 0.32
 ],
 [
 "NXPI",
 "NXP Semiconductors NV",
-0.3
+0.32
 ],
 [
-"MPWR",
-"Monolithic Power Systems Inc",
+"ROST",
+"Ross Stores Inc",
+0.32
+],
+[
+"DDOG",
+"Datadog Inc",
 0.29
-],
-[
-"LITE",
-"Lumentum Holdings Inc",
-0.28
 ],
 [
 "FAST",
 "Fastenal Co",
+0.28
+],
+[
+"PCAR",
+"PACCAR Inc",
 0.27
 ],
 [
-"BKR",
-"Baker Hughes Co",
-0.24
+"PDD",
+"PDD Holdings Inc",
+0.27
 ],
 [
 "IDXX",
 "IDEXX Laboratories Inc",
-0.24
+0.26
 ],
 [
-"ADSK",
-"Autodesk Inc",
+"HONA",
+"Honeywell Aerospace Inc",
+0.25
+],
+[
+"LITE",
+"Lumentum Holdings Inc",
 0.24
 ],
 [
@@ -370,68 +375,58 @@
 0.24
 ],
 [
-"PCAR",
-"PACCAR Inc",
+"CCEP",
+"Coca-Cola Europacific Partners PLC",
 0.24
 ],
 [
-"PDD",
-"PDD Holdings Inc",
+"ADSK",
+"Autodesk Inc",
 0.24
 ],
 [
-"HONA",
-"Honeywell Aerospace Inc",
+"PYPL",
+"PayPal Holdings Inc",
+0.24
+],
+[
+"BKR",
+"Baker Hughes Co",
 0.23
 ],
 [
 "XEL",
 "Xcel Energy Inc",
-0.22
-],
-[
-"PYPL",
-"PayPal Holdings Inc",
-0.22
-],
-[
-"CCEP",
-"Coca-Cola Europacific Partners PLC",
-0.22
-],
-[
-"MSTR",
-"Strategy Inc",
-0.22
+0.23
 ],
 [
 "EXC",
 "Exelon Corp",
-0.21
-],
-[
-"ROP",
-"Roper Technologies Inc",
-0.21
+0.22
 ],
 [
 "KDP",
 "Keurig Dr Pepper Inc",
+0.22
+],
+[
+"ROP",
+"Roper Technologies Inc",
+0.22
+],
+[
+"TTWO",
+"Take-Two Interactive Software Inc",
 0.21
 ],
 [
 "FER",
 "Ferrovial NV",
-0.19
+0.21
 ],
 [
 "TRI",
 "Thomson Reuters Corp",
-0.19
-],
-[
-"TER",
-"Teradyne Inc",
 0.19
 ],
 [
@@ -440,13 +435,8 @@
 0.19
 ],
 [
-"MCHP",
-"Microchip Technology Inc",
-0.19
-],
-[
-"WDAY",
-"Workday Inc",
+"GEHC",
+"GE HealthCare Technologies Inc",
 0.18
 ],
 [
@@ -457,47 +447,47 @@
 [
 "ODFL",
 "Old Dominion Freight Line Inc",
-0.17
+0.18
 ],
 [
-"TTWO",
-"Take-Two Interactive Software Inc",
+"TER",
+"Teradyne Inc",
+0.18
+],
+[
+"MCHP",
+"Microchip Technology Inc",
 0.16
-],
-[
-"GEHC",
-"GE HealthCare Technologies Inc",
-0.16
-],
-[
-"NBIS",
-"Nebius Group NV",
-0.16
-],
-[
-"AXON",
-"Axon Enterprise Inc",
-0.15
 ],
 [
 "RKLB",
 "Rocket Lab Corp",
-0.15
+0.16
+],
+[
+"WDAY",
+"Workday Inc",
+0.16
 ],
 [
 "DXCM",
 "Dexcom Inc",
+0.15
+],
+[
+"MSTR",
+"Strategy Inc",
 0.14
 ],
 [
 null,
 "CME E-Mini NASDAQ 100 Index Future",
-0.14
+0.13
 ],
 [
-"USD",
-"CASH & EQUIVALENTS",
-0.14
+"AXON",
+"Axon Enterprise Inc",
+0.13
 ],
 [
 "CPRT",
@@ -510,9 +500,19 @@ null,
 0.11
 ],
 [
+"NBIS",
+"Nebius Group NV",
+0.11
+],
+[
 "ALNY",
 "Alnylam Pharmaceuticals Inc",
 0.1
+],
+[
+"USD",
+"CASH & EQUIVALENTS",
+0.03
 ],
 [
 null,

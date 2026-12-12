@@ -2,157 +2,162 @@
 [
 "AAPL",
 "APPLE INC",
-7.84
+8.01
 ],
 [
 "NVDA",
 "NVIDIA CORP",
-6.3
+5.33
 ],
 [
 "MSFT",
 "MICROSOFT CORP",
-6.1
+5.3
 ],
 [
 "AMZN",
 "AMAZON.COM INC",
-4.1
+3.96
 ],
 [
 "GOOGL",
 "ALPHABET INC CL A",
-2.6
+2.65
 ],
 [
 "AVGO",
 "BROADCOM INC",
-2.43
+2.39
 ],
 [
 "META",
 "META PLATFORMS INC CLASS A",
-2.18
+2.19
 ],
 [
 "GOOG",
 "ALPHABET INC CL C",
-2.09
-],
-[
-"LLY",
-"ELI LILLY + CO",
-1.77
-],
-[
-"BRK.B",
-"BERKSHIRE HATHAWAY INC CL B",
-1.67
+2.12
 ],
 [
 "TSLA",
 "TESLA INC",
-1.65
+1.84
+],
+[
+"LLY",
+"ELI LILLY + CO",
+1.81
+],
+[
+"BRK.B",
+"BERKSHIRE HATHAWAY INC CL B",
+1.72
 ],
 [
 "JPM",
 "JPMORGAN CHASE + CO",
-1.4
-],
-[
-"AMD",
-"ADVANCED MICRO DEVICES",
-1.3
+1.34
 ],
 [
 "MU",
 "MICRON TECHNOLOGY INC",
-1.26
+1.3
+],
+[
+"AMD",
+"ADVANCED MICRO DEVICES",
+1.17
 ],
 [
 "V",
 "VISA INC CLASS A SHARES",
-1.11
-],
-[
-"JNJ",
-"JOHNSON + JOHNSON",
-1.04
+1.16
 ],
 [
 "XOM",
 "EXXONMOBIL HOLDINGS CORP",
-1.04
+1.06
+],
+[
+"JNJ",
+"JOHNSON + JOHNSON",
+1.03
 ],
 [
 "WMT",
 "WALMART INC",
-0.86
+0.9
 ],
 [
 "MA",
 "MASTERCARD INC A",
-0.82
+0.86
 ],
 [
 "ABBV",
 "ABBVIE INC",
-0.8
+0.81
 ],
 [
 "COST",
 "COSTCO WHOLESALE CORP",
-0.73
-],
-[
-"CVX",
-"CHEVRON CORP",
-0.64
-],
-[
-"PG",
-"PROCTER + GAMBLE CO/THE",
-0.6
-],
-[
-"PLTR",
-"PALANTIR TECHNOLOGIES INC A",
-0.6
+0.78
 ],
 [
 "CSCO",
 "CISCO SYSTEMS INC",
+0.68
+],
+[
+"CVX",
+"CHEVRON CORP",
+0.67
+],
+[
+"PLTR",
+"PALANTIR TECHNOLOGIES INC A",
+0.65
+],
+[
+"PG",
+"PROCTER + GAMBLE CO/THE",
+0.65
+],
+[
+"PANW",
+"PALO ALTO NETWORKS INC",
 0.6
 ],
 [
 "KO",
 "COCA COLA CO/THE",
-0.58
+0.59
 ],
 [
 "MRK",
 "MERCK + CO. INC.",
-0.56
+0.57
 ],
 [
-"UNH",
-"UNITEDHEALTH GROUP INC",
+"HD",
+"HOME DEPOT INC",
 0.56
 ],
 [
 "GE",
 "GENERAL ELECTRIC",
-0.54
+0.55
 ],
 [
-"HD",
-"HOME DEPOT INC",
-0.54
+"UNH",
+"UNITEDHEALTH GROUP INC",
+0.51
 ],
 [
 "BAC",
 "BANK OF AMERICA CORP",
-0.51
+0.48
 ],
 [
 "PM",
@@ -160,39 +165,29 @@
 0.47
 ],
 [
-"AMAT",
-"APPLIED MATERIALS INC",
-0.46
-],
-[
 "INTC",
 "INTEL CORP",
-0.44
-],
-[
-"LRCX",
-"LAM RESEARCH CORP",
-0.43
-],
-[
-"TXN",
-"TEXAS INSTRUMENTS INC",
-0.42
+0.46
 ],
 [
 "RTX",
 "RTX CORP",
-0.42
+0.44
+],
+[
+"CRWD",
+"CROWDSTRIKE HOLDINGS INC A",
+0.43
 ],
 [
 "CAT",
 "CATERPILLAR INC",
-0.41
+0.43
 ],
 [
-"PANW",
-"PALO ALTO NETWORKS INC",
-0.41
+"AMGN",
+"AMGEN INC",
+0.42
 ],
 [
 "TMO",
@@ -200,48 +195,53 @@
 0.41
 ],
 [
-"GS",
-"GOLDMAN SACHS GROUP INC",
+"TXN",
+"TEXAS INSTRUMENTS INC",
 0.41
 ],
 [
-"NFLX",
-"NETFLIX INC",
-0.41
-],
-[
-"WFC",
-"WELLS FARGO + CO",
+"AMAT",
+"APPLIED MATERIALS INC",
 0.4
 ],
 [
-"AMGN",
-"AMGEN INC",
+"IBM",
+"INTL BUSINESS MACHINES CORP",
+0.4
+],
+[
+"LRCX",
+"LAM RESEARCH CORP",
 0.39
 ],
 [
 "LIN",
 "LINDE PLC",
-0.37
+0.39
 ],
 [
-"ORCL",
-"ORACLE CORP",
+"WFC",
+"WELLS FARGO + CO",
+0.39
+],
+[
+"NFLX",
+"NETFLIX INC",
+0.38
+],
+[
+"GS",
+"GOLDMAN SACHS GROUP INC",
+0.38
+],
+[
+"DIS",
+"WALT DISNEY CO/THE",
 0.36
 ],
 [
-"IBM",
-"INTL BUSINESS MACHINES CORP",
-0.36
-],
-[
-"CRWD",
-"CROWDSTRIKE HOLDINGS INC A",
-0.35
-],
-[
-"MS",
-"MORGAN STANLEY",
+"GILD",
+"GILEAD SCIENCES INC",
 0.34
 ],
 [
@@ -250,33 +250,43 @@
 0.33
 ],
 [
-"GILD",
-"GILEAD SCIENCES INC",
+"ANET",
+"ARISTA NETWORKS INC",
 0.33
 ],
 [
-"DIS",
-"WALT DISNEY CO/THE",
+"MS",
+"MORGAN STANLEY",
 0.32
-],
-[
-"C",
-"CITIGROUP INC",
-0.32
-],
-[
-"KLAC",
-"KLA CORP",
-0.31
 ],
 [
 "MCD",
 "MCDONALD S CORP",
-0.31
+0.32
+],
+[
+"VZ",
+"VERIZON COMMUNICATIONS INC",
+0.32
 ],
 [
 "APH",
 "AMPHENOL CORP CL A",
+0.31
+],
+[
+"C",
+"CITIGROUP INC",
+0.31
+],
+[
+"ORCL",
+"ORACLE CORP",
+0.3
+],
+[
+"KLAC",
+"KLA CORP",
 0.3
 ],
 [
@@ -285,19 +295,14 @@
 0.3
 ],
 [
-"ANET",
-"ARISTA NETWORKS INC",
-0.3
+"WELL",
+"WELLTOWER INC",
+0.29
 ],
 [
-"VZ",
-"VERIZON COMMUNICATIONS INC",
-0.3
-],
-[
-"ADI",
-"ANALOG DEVICES INC",
-0.3
+"NEE",
+"NEXTERA ENERGY INC",
+0.29
 ],
 [
 "ABT",
@@ -305,33 +310,18 @@
 0.29
 ],
 [
-"QCOM",
-"QUALCOMM INC",
-0.29
-],
-[
-"NEE",
-"NEXTERA ENERGY INC",
-0.28
-],
-[
-"WELL",
-"WELLTOWER INC",
-0.28
-],
-[
 "UNP",
 "UNION PACIFIC CORP",
+0.28
+],
+[
+"QCOM",
+"QUALCOMM INC",
 0.27
 ],
 [
-"BLK",
-"BLACKROCK INC",
-0.27
-],
-[
-"CRM",
-"SALESFORCE INC",
+"ADI",
+"ANALOG DEVICES INC",
 0.27
 ],
 [
@@ -340,8 +330,13 @@
 0.27
 ],
 [
-"AXP",
-"AMERICAN EXPRESS CO",
+"COP",
+"CONOCOPHILLIPS",
+0.26
+],
+[
+"BLK",
+"BLACKROCK INC",
 0.26
 ],
 [
@@ -350,23 +345,33 @@
 0.26
 ],
 [
-"COP",
-"CONOCOPHILLIPS",
-0.25
-],
-[
-"ISRG",
-"INTUITIVE SURGICAL INC",
-0.25
+"AXP",
+"AMERICAN EXPRESS CO",
+0.26
 ],
 [
 "ACN",
 "ACCENTURE PLC CL A",
-0.24
+0.25
+],
+[
+"T",
+"AT+T INC",
+0.25
 ],
 [
 "TJX",
 "TJX COMPANIES INC",
+0.24
+],
+[
+"ISRG",
+"INTUITIVE SURGICAL INC",
+0.24
+],
+[
+"CRM",
+"SALESFORCE INC",
 0.23
 ],
 [
@@ -375,19 +380,9 @@
 0.23
 ],
 [
-"T",
-"AT+T INC",
-0.23
-],
-[
 "DHR",
 "DANAHER CORP",
 0.23
-],
-[
-"UBER",
-"UBER TECHNOLOGIES INC",
-0.22
 ],
 [
 "SPGI",
@@ -397,11 +392,11 @@
 [
 "VRTX",
 "VERTEX PHARMACEUTICALS INC",
-0.21
+0.22
 ],
 [
-"ETN",
-"EATON CORP PLC",
+"LOW",
+"LOWE S COS INC",
 0.21
 ],
 [
@@ -410,59 +405,64 @@
 0.21
 ],
 [
-"MRVL",
-"MARVELL TECHNOLOGY INC",
-0.21
-],
-[
 "PGR",
 "PROGRESSIVE CORP",
 0.21
 ],
 [
-"LOW",
-"LOWE S COS INC",
-0.2
+"ETN",
+"EATON CORP PLC",
+0.21
 ],
 [
-"CB",
-"CHUBB LTD",
-0.2
+"MRVL",
+"MARVELL TECHNOLOGY INC",
+0.21
 ],
 [
 "BMY",
 "BRISTOL MYERS SQUIBB CO",
-0.2
+0.21
 ],
 [
 "MO",
 "ALTRIA GROUP INC",
+0.21
+],
+[
+"CB",
+"CHUBB LTD",
+0.21
+],
+[
+"UBER",
+"UBER TECHNOLOGIES INC",
+0.21
+],
+[
+"LMT",
+"LOCKHEED MARTIN CORP",
 0.2
 ],
 [
-"NEM",
-"NEWMONT CORP",
-0.19
+"ADP",
+"AUTOMATIC DATA PROCESSING",
+0.2
 ],
 [
 "MCK",
 "MCKESSON CORP",
-0.19
-],
-[
-"SNDK",
-"SANDISK CORP",
-0.19
+0.2
 ],
 [
 "SBUX",
 "STARBUCKS CORP",
-0.19
+0.2
 ],
 [
-"MDT",
-"MEDTRONIC PLC",
-0.19
+"STX",
+"SEAGATE TECHNOLOGY HOLDINGS",
+0.2
 ],
 [
 "PLD",
@@ -470,8 +470,8 @@
 0.19
 ],
 [
-"LMT",
-"LOCKHEED MARTIN CORP",
+"NEM",
+"NEWMONT CORP",
 0.19
 ],
 [
@@ -480,13 +480,23 @@
 0.19
 ],
 [
-"ADP",
-"AUTOMATIC DATA PROCESSING",
+"SNDK",
+"SANDISK CORP",
 0.19
 ],
 [
-"COF",
-"CAPITAL ONE FINANCIAL CORP",
+"MDT",
+"MEDTRONIC PLC",
+0.18
+],
+[
+"CME",
+"CME GROUP INC",
+0.18
+],
+[
+"WDC",
+"WESTERN DIGITAL CORP",
 0.18
 ],
 [
@@ -495,23 +505,33 @@
 0.18
 ],
 [
-"CVS",
-"CVS HEALTH CORP",
-0.18
-],
-[
-"STX",
-"SEAGATE TECHNOLOGY HOLDINGS",
-0.18
-],
-[
 "SYK",
 "STRYKER CORP",
+0.18
+],
+[
+"SO",
+"SOUTHERN CO/THE",
 0.17
 ],
 [
-"CME",
-"CME GROUP INC",
+"CVS",
+"CVS HEALTH CORP",
+0.17
+],
+[
+"FTNT",
+"FORTINET INC",
+0.17
+],
+[
+"COF",
+"CAPITAL ONE FINANCIAL CORP",
+0.17
+],
+[
+"DELL",
+"DELL TECHNOLOGIES C",
 0.17
 ],
 [
@@ -520,38 +540,18 @@
 0.17
 ],
 [
-"SO",
-"SOUTHERN CO/THE",
-0.17
-],
-[
 "APP",
 "APPLOVIN CORP CLASS A",
 0.17
 ],
 [
-"WDC",
-"WESTERN DIGITAL CORP",
+"DUK",
+"DUKE ENERGY CORP",
 0.16
 ],
 [
-"EQIX",
-"EQUINIX INC",
-0.16
-],
-[
-"NOW",
-"SERVICENOW INC",
-0.16
-],
-[
-"BNY",
-"BANK OF NEW YORK MELLON CORP",
-0.16
-],
-[
-"DELL",
-"DELL TECHNOLOGIES C",
+"MRSH",
+"MARSH + MCLENNAN COS",
 0.16
 ],
 [
@@ -560,34 +560,39 @@
 0.16
 ],
 [
-"DUK",
-"DUKE ENERGY CORP",
+"PSX",
+"PHILLIPS 66",
 0.16
 ],
 [
-"PSX",
-"PHILLIPS 66",
-0.15
+"EQIX",
+"EQUINIX INC",
+0.16
+],
+[
+"REGN",
+"REGENERON PHARMACEUTICALS",
+0.16
 ],
 [
 "ICE",
 "INTERCONTINENTAL EXCHANGE IN",
-0.15
+0.16
 ],
 [
-"MRSH",
-"MARSH + MCLENNAN COS",
-0.15
+"BNY",
+"BANK OF NEW YORK MELLON CORP",
+0.16
 ],
 [
 "MMM",
 "3M CO",
-0.15
+0.16
 ],
 [
-"USB",
-"US BANCORP",
-0.15
+"PWR",
+"QUANTA SERVICES INC",
+0.16
 ],
 [
 "CSX",
@@ -595,73 +600,43 @@
 0.15
 ],
 [
-"ADBE",
-"ADOBE INC",
-0.14
-],
-[
-"EMR",
-"EMERSON ELECTRIC CO",
-0.14
+null,
+"US DOLLAR",
+0.15
 ],
 [
 "GD",
 "GENERAL DYNAMICS CORP",
-0.14
+0.15
 ],
 [
 "MRNA",
 "MODERNA INC",
-0.14
+0.15
 ],
 [
-"ELV",
-"ELEVANCE HEALTH INC",
-0.14
+"MSI",
+"MOTOROLA SOLUTIONS INC",
+0.15
 ],
 [
-"INTU",
-"INTUIT INC",
-0.14
+"EMR",
+"EMERSON ELECTRIC CO",
+0.15
 ],
 [
 "TT",
 "TRANE TECHNOLOGIES PLC",
-0.14
-],
-[
-"PNC",
-"PNC FINANCIAL SERVICES GROUP",
-0.14
+0.15
 ],
 [
 "BX",
 "BLACKSTONE INC",
-0.14
+0.15
 ],
 [
-"MAR",
-"MARRIOTT INTERNATIONAL CL A",
-0.14
-],
-[
-"CDNS",
-"CADENCE DESIGN SYS INC",
-0.14
-],
-[
-"REGN",
-"REGENERON PHARMACEUTICALS",
-0.14
-],
-[
-"GLW",
-"CORNING INC",
-0.14
-],
-[
-"AMT",
-"AMERICAN TOWER CORP",
+"HWM",
+"HOWMET AEROSPACE INC",
 0.14
 ],
 [
@@ -670,48 +645,63 @@
 0.14
 ],
 [
-"CEG",
-"CONSTELLATION ENERGY",
+"MAR",
+"MARRIOTT INTERNATIONAL CL A",
 0.14
 ],
 [
-"SNPS",
-"SYNOPSYS INC",
+"WMB",
+"WILLIAMS COS INC",
 0.14
 ],
 [
-"PWR",
-"QUANTA SERVICES INC",
-0.13
+"GLW",
+"CORNING INC",
+0.14
 ],
 [
-"CMCSA",
-"COMCAST CORP CLASS A",
-0.13
+"UPS",
+"UNITED PARCEL SERVICE CL B",
+0.14
 ],
 [
-"HWM",
-"HOWMET AEROSPACE INC",
-0.13
+"USB",
+"US BANCORP",
+0.14
 ],
 [
-"MSI",
-"MOTOROLA SOLUTIONS INC",
-0.13
+"AMT",
+"AMERICAN TOWER CORP",
+0.14
 ],
 [
-"FCX",
-"FREEPORT MCMORAN INC",
-0.13
+"NOW",
+"SERVICENOW INC",
+0.14
 ],
 [
 "JCI",
 "JOHNSON CONTROLS INTERNATION",
+0.14
+],
+[
+"ADBE",
+"ADOBE INC",
+0.14
+],
+[
+"CMCSA",
+"COMCAST CORP CLASS A",
+0.14
+],
+[
+"TRV",
+"TRAVELERS COS INC/THE",
 0.13
 ],
 [
-"HLT",
-"HILTON WORLDWIDE HOLDINGS IN",
+"PNC",
+"PNC FINANCIAL SERVICES GROUP",
 0.13
 ],
 [
@@ -720,23 +710,28 @@
 0.13
 ],
 [
+"ELV",
+"ELEVANCE HEALTH INC",
+0.13
+],
+[
+"HLT",
+"HILTON WORLDWIDE HOLDINGS IN",
+0.13
+],
+[
+"SHW",
+"SHERWIN WILLIAMS CO/THE",
+0.13
+],
+[
 "RCL",
 "ROYAL CARIBBEAN CRUISES LTD",
 0.13
 ],
 [
-"TRV",
-"TRAVELERS COS INC/THE",
-0.13
-],
-[
-"UPS",
-"UNITED PARCEL SERVICE CL B",
-0.13
-],
-[
-"WMB",
-"WILLIAMS COS INC",
+"CEG",
+"CONSTELLATION ENERGY",
 0.13
 ],
 [
@@ -745,14 +740,24 @@
 0.13
 ],
 [
-"SHW",
-"SHERWIN WILLIAMS CO/THE",
-0.12
+"CDNS",
+"CADENCE DESIGN SYS INC",
+0.13
 ],
 [
-"CI",
-"THE CIGNA GROUP",
-0.12
+"TGT",
+"TARGET CORP",
+0.13
+],
+[
+"CL",
+"COLGATE PALMOLIVE CO",
+0.13
+],
+[
+"ECL",
+"ECOLAB INC",
+0.13
 ],
 [
 "EOG",
@@ -760,18 +765,18 @@
 0.12
 ],
 [
-"ABNB",
-"AIRBNB INC CLASS A",
+"NOC",
+"NORTHROP GRUMMAN CORP",
 0.12
 ],
 [
-"CL",
-"COLGATE PALMOLIVE CO",
+"SNPS",
+"SYNOPSYS INC",
 0.12
 ],
 [
-"GM",
-"GENERAL MOTORS CO",
+"FCX",
+"FREEPORT MCMORAN INC",
 0.12
 ],
 [
@@ -780,23 +785,18 @@
 0.12
 ],
 [
-"ECL",
-"ECOLAB INC",
+"NSC",
+"NORFOLK SOUTHERN CORP",
 0.12
 ],
 [
-"ROST",
-"ROSS STORES INC",
+"ABNB",
+"AIRBNB INC CLASS A",
 0.12
 ],
 [
-"FTNT",
-"FORTINET INC",
-0.12
-],
-[
-"MCO",
-"MOODY S CORP",
+"INTU",
+"INTUIT INC",
 0.12
 ],
 [
@@ -805,18 +805,43 @@
 0.12
 ],
 [
-"VRT",
-"VERTIV HOLDINGS CO A",
-0.12
-],
-[
 "ITW",
 "ILLINOIS TOOL WORKS",
 0.12
 ],
 [
-"HCA",
-"HCA HEALTHCARE INC",
+"AJG",
+"ARTHUR J GALLAGHER + CO",
+0.12
+],
+[
+"GM",
+"GENERAL MOTORS CO",
+0.12
+],
+[
+"VRT",
+"VERTIV HOLDINGS CO A",
+0.12
+],
+[
+"ORLY",
+"O REILLY AUTOMOTIVE INC",
+0.12
+],
+[
+"HON",
+"HONEYWELL INTERNATIONAL INC",
+0.12
+],
+[
+"MCO",
+"MOODY S CORP",
+0.12
+],
+[
+"CI",
+"THE CIGNA GROUP",
 0.11
 ],
 [
@@ -825,58 +850,8 @@
 0.11
 ],
 [
-"NSC",
-"NORFOLK SOUTHERN CORP",
-0.11
-],
-[
-"TGT",
-"TARGET CORP",
-0.11
-],
-[
-"NOC",
-"NORTHROP GRUMMAN CORP",
-0.11
-],
-[
-"AJG",
-"ARTHUR J GALLAGHER + CO",
-0.11
-],
-[
-"ORLY",
-"O REILLY AUTOMOTIVE INC",
-0.11
-],
-[
-"HON",
-"HONEYWELL INTERNATIONAL INC",
-0.11
-],
-[
-"AON",
-"AON PLC CLASS A",
-0.11
-],
-[
 "FDX",
 "FEDEX CORP",
-0.11
-],
-[
-"AEP",
-"AMERICAN ELECTRIC POWER",
-0.11
-],
-[
-"KKR",
-"KKR + CO INC",
-0.11
-],
-[
-"APD",
-"AIR PRODUCTS + CHEMICALS INC",
 0.11
 ],
 [
@@ -885,19 +860,54 @@
 0.11
 ],
 [
+"APD",
+"AIR PRODUCTS + CHEMICALS INC",
+0.11
+],
+[
+"AON",
+"AON PLC CLASS A",
+0.11
+],
+[
+"AEP",
+"AMERICAN ELECTRIC POWER",
+0.11
+],
+[
+"HCA",
+"HCA HEALTHCARE INC",
+0.11
+],
+[
+"COR",
+"CENCORA INC",
+0.11
+],
+[
+"NXPI",
+"NXP SEMICONDUCTORS NV",
+0.11
+],
+[
+"ALL",
+"ALLSTATE CORP",
+0.11
+],
+[
 "KMB",
 "KIMBERLY CLARK CORP",
-0.1
+0.11
 ],
 [
 "TDG",
 "TRANSDIGM GROUP INC",
-0.1
+0.11
 ],
 [
-"DASH",
-"DOORDASH INC A",
-0.1
+"TRGP",
+"TARGA RESOURCES CORP",
+0.11
 ],
 [
 "MPWR",
@@ -905,23 +915,18 @@
 0.1
 ],
 [
-"COR",
-"CENCORA INC",
+"ROST",
+"ROSS STORES INC",
 0.1
 ],
 [
-"NXPI",
-"NXP SEMICONDUCTORS NV",
+"KKR",
+"KKR + CO INC",
 0.1
 ],
 [
-"ALL",
-"ALLSTATE CORP",
-0.1
-],
-[
-"MNST",
-"MONSTER BEVERAGE CORP",
+"KMI",
+"KINDER MORGAN INC",
 0.1
 ],
 [
@@ -930,18 +935,13 @@
 0.1
 ],
 [
-"HOOD",
-"ROBINHOOD MARKETS INC A",
+"MNST",
+"MONSTER BEVERAGE CORP",
 0.1
 ],
 [
-"CRH",
-"CRH PLC",
-0.1
-],
-[
-"CAH",
-"CARDINAL HEALTH INC",
+"DASH",
+"DOORDASH INC A",
 0.1
 ],
 [
@@ -950,13 +950,13 @@
 0.1
 ],
 [
-"HPE",
-"HEWLETT PACKARD ENTERPRISE",
+"CRH",
+"CRH PLC",
 0.1
 ],
 [
-"DLR",
-"DIGITAL REALTY TRUST INC",
+"BE",
+"BLOOM ENERGY CORP A",
 0.1
 ],
 [
@@ -965,8 +965,33 @@
 0.1
 ],
 [
+"CAH",
+"CARDINAL HEALTH INC",
+0.1
+],
+[
+"DDOG",
+"DATADOG INC CLASS A",
+0.1
+],
+[
 "FAST",
 "FASTENAL CO",
+0.1
+],
+[
+"EW",
+"EDWARDS LIFESCIENCES CORP",
+0.1
+],
+[
+"NUE",
+"NUCOR CORP",
+0.1
+],
+[
+"HPE",
+"HEWLETT PACKARD ENTERPRISE",
 0.1
 ],
 [
@@ -975,48 +1000,18 @@
 0.1
 ],
 [
-"TFC",
-"TRUIST FINANCIAL CORP",
-0.09
-],
-[
-"KMI",
-"KINDER MORGAN INC",
-0.09
-],
-[
-"TRGP",
-"TARGA RESOURCES CORP",
-0.09
-],
-[
-"EW",
-"EDWARDS LIFESCIENCES CORP",
-0.09
-],
-[
 "D",
 "DOMINION ENERGY INC",
+0.1
+],
+[
+"PCAR",
+"PACCAR INC",
 0.09
 ],
 [
-"DDOG",
-"DATADOG INC CLASS A",
-0.09
-],
-[
-null,
-"US DOLLAR",
-0.09
-],
-[
-"NUE",
-"NUCOR CORP",
-0.09
-],
-[
-"APO",
-"APOLLO GLOBAL MANAGEMENT INC",
+"DLR",
+"DIGITAL REALTY TRUST INC",
 0.09
 ],
 [
@@ -1025,13 +1020,8 @@ null,
 0.09
 ],
 [
-"AFL",
-"AFLAC INC",
-0.09
-],
-[
-"PSA",
-"PUBLIC STORAGE",
+"OKE",
+"ONEOK INC",
 0.09
 ],
 [
@@ -1040,38 +1030,43 @@ null,
 0.09
 ],
 [
-"PCAR",
-"PACCAR INC",
+"APO",
+"APOLLO GLOBAL MANAGEMENT INC",
 0.09
 ],
 [
-"OKE",
-"ONEOK INC",
+"PSA",
+"PUBLIC STORAGE",
+0.09
+],
+[
+"IDXX",
+"IDEXX LABORATORIES INC",
+0.09
+],
+[
+"TFC",
+"TRUIST FINANCIAL CORP",
+0.09
+],
+[
+"AFL",
+"AFLAC INC",
 0.09
 ],
 [
 "AME",
 "AMETEK INC",
-0.08
+0.09
 ],
 [
-"IDXX",
-"IDEXX LABORATORIES INC",
-0.08
+"HOOD",
+"ROBINHOOD MARKETS INC A",
+0.09
 ],
 [
-"ADSK",
-"AUTODESK INC",
-0.08
-],
-[
-"DAL",
-"DELTA AIR LINES INC",
-0.08
-],
-[
-"BE",
-"BLOOM ENERGY CORP A",
+"SRE",
+"SEMPRA",
 0.08
 ],
 [
@@ -1080,68 +1075,13 @@ null,
 0.08
 ],
 [
-"HONA",
-"HONEYWELL AEROSPACE INC",
-0.08
-],
-[
-"HUM",
-"HUMANA INC",
-0.08
-],
-[
-"AZO",
-"AUTOZONE INC",
-0.08
-],
-[
 "CVNA",
 "CARVANA CO",
 0.08
 ],
 [
-"ETR",
-"ENTERGY CORP",
-0.08
-],
-[
-"LITE",
-"LUMENTUM HOLDINGS INC",
-0.08
-],
-[
-"SRE",
-"SEMPRA",
-0.08
-],
-[
-"KDP",
-"KEURIG DR PEPPER INC",
-0.08
-],
-[
-"LHX",
-"L3HARRIS TECHNOLOGIES INC",
-0.08
-],
-[
-"WAB",
-"WABTEC CORP",
-0.08
-],
-[
-"FERG",
-"FERGUSON ENTERPRISES INC",
-0.08
-],
-[
-"XEL",
-"XCEL ENERGY INC",
-0.08
-],
-[
-"PYPL",
-"PAYPAL HOLDINGS INC",
+"HONA",
+"HONEYWELL AEROSPACE INC",
 0.08
 ],
 [
@@ -1150,88 +1090,138 @@ null,
 0.08
 ],
 [
+"HUM",
+"HUMANA INC",
+0.08
+],
+[
+"ETR",
+"ENTERGY CORP",
+0.08
+],
+[
+"AZO",
+"AUTOZONE INC",
+0.08
+],
+[
+"LITE",
+"LUMENTUM HOLDINGS INC",
+0.08
+],
+[
+"XEL",
+"XCEL ENERGY INC",
+0.08
+],
+[
+"ADSK",
+"AUTODESK INC",
+0.08
+],
+[
+"WAB",
+"WABTEC CORP",
+0.08
+],
+[
+"LHX",
+"L3HARRIS TECHNOLOGIES INC",
+0.08
+],
+[
+"FERG",
+"FERGUSON ENTERPRISES INC",
+0.08
+],
+[
+"KDP",
+"KEURIG DR PEPPER INC",
+0.08
+],
+[
 "KEYS",
 "KEYSIGHT TECHNOLOGIES IN",
 0.08
 ],
 [
-"EBAY",
-"EBAY INC",
-0.08
-],
-[
-"FITB",
-"FIFTH THIRD BANCORP",
+"DAL",
+"DELTA AIR LINES INC",
 0.08
 ],
 [
 "NDAQ",
 "NASDAQ INC",
-0.07
+0.08
 ],
 [
 "RSG",
 "REPUBLIC SERVICES INC",
-0.07
+0.08
 ],
 [
-"VYLR",
-"VYLOR INC",
-0.07
+"PYPL",
+"PAYPAL HOLDINGS INC",
+0.08
 ],
 [
-"F",
-"FORD MOTOR CO",
-0.07
-],
-[
-"GRMN",
-"GARMIN LTD",
-0.07
-],
-[
-"DVN",
-"DEVON ENERGY CORP",
-0.07
-],
-[
-"MSCI",
-"MSCI INC",
-0.07
-],
-[
-"BKR",
-"BAKER HUGHES CO",
-0.07
-],
-[
-"VMRK",
-"VIVMARK RESIDENTIAL",
-0.07
-],
-[
-"STT",
-"STATE STREET CORP",
-0.07
-],
-[
-"EXC",
-"EXELON CORP",
-0.07
+"CMG",
+"CHIPOTLE MEXICAN GRILL INC",
+0.08
 ],
 [
 "ROP",
 "ROPER TECHNOLOGIES INC",
-0.07
+0.08
+],
+[
+"BKR",
+"BAKER HUGHES CO",
+0.08
+],
+[
+"GRMN",
+"GARMIN LTD",
+0.08
+],
+[
+"COHR",
+"COHERENT CORP",
+0.08
+],
+[
+"MSCI",
+"MSCI INC",
+0.08
 ],
 [
 "WAT",
 "WATERS CORP",
-0.07
+0.08
 ],
 [
-"NKE",
-"NIKE INC CL B",
+"DVN",
+"DEVON ENERGY CORP",
+0.08
+],
+[
+"VMRK",
+"VIVMARK RESIDENTIAL",
+0.08
+],
+[
+"EXC",
+"EXELON CORP",
+0.08
+],
+[
+"VYLR",
+"VYLOR INC",
+0.08
+],
+[
+"F",
+"FORD MOTOR CO",
 0.07
 ],
 [
@@ -1240,38 +1230,8 @@ null,
 0.07
 ],
 [
-"XYZ",
-"BLOCK INC",
-0.07
-],
-[
-"AMP",
-"AMERIPRISE FINANCIAL INC",
-0.07
-],
-[
-"VEEV",
-"VEEVA SYSTEMS INC CLASS A",
-0.07
-],
-[
-"CMG",
-"CHIPOTLE MEXICAN GRILL INC",
-0.07
-],
-[
-"IQV",
-"IQVIA HOLDINGS INC",
-0.07
-],
-[
-"ED",
-"CONSOLIDATED EDISON INC",
-0.07
-],
-[
-"ROK",
-"ROCKWELL AUTOMATION INC",
+"CARR",
+"CARRIER GLOBAL CORP",
 0.07
 ],
 [
@@ -1280,8 +1240,43 @@ null,
 0.07
 ],
 [
-"CARR",
-"CARRIER GLOBAL CORP",
+"ED",
+"CONSOLIDATED EDISON INC",
+0.07
+],
+[
+"FITB",
+"FIFTH THIRD BANCORP",
+0.07
+],
+[
+"STT",
+"STATE STREET CORP",
+0.07
+],
+[
+"ROK",
+"ROCKWELL AUTOMATION INC",
+0.07
+],
+[
+"BIIB",
+"BIOGEN INC",
+0.07
+],
+[
+"AMP",
+"AMERIPRISE FINANCIAL INC",
+0.07
+],
+[
+"IQV",
+"IQVIA HOLDINGS INC",
+0.07
+],
+[
+"EBAY",
+"EBAY INC",
 0.07
 ],
 [
@@ -1290,18 +1285,33 @@ null,
 0.07
 ],
 [
+"NKE",
+"NIKE INC CL B",
+0.07
+],
+[
+"FIX",
+"COMFORT SYSTEMS USA INC",
+0.07
+],
+[
+"XYZ",
+"BLOCK INC",
+0.07
+],
+[
+"VEEV",
+"VEEVA SYSTEMS INC CLASS A",
+0.07
+],
+[
 "PRU",
 "PRUDENTIAL FINANCIAL INC",
 0.07
 ],
 [
-"COHR",
-"COHERENT CORP",
-0.06
-],
-[
-"OXY",
-"OCCIDENTAL PETROLEUM CORP",
+"TTWO",
+"TAKE TWO INTERACTIVE SOFTWRE",
 0.06
 ],
 [
@@ -1310,88 +1320,8 @@ null,
 0.06
 ],
 [
-"TTWO",
-"TAKE TWO INTERACTIVE SOFTWRE",
-0.06
-],
-[
-"UAL",
-"UNITED AIRLINES HOLDINGS INC",
-0.06
-],
-[
-"CCL",
-"CARNIVAL CORP LTD",
-0.06
-],
-[
 "KR",
 "KROGER CO",
-0.06
-],
-[
-"FIX",
-"COMFORT SYSTEMS USA INC",
-0.06
-],
-[
-"TER",
-"TERADYNE INC",
-0.06
-],
-[
-"CIEN",
-"CIENA CORP",
-0.06
-],
-[
-"CBRE",
-"CBRE GROUP INC A",
-0.06
-],
-[
-"WEC",
-"WEC ENERGY GROUP INC",
-0.06
-],
-[
-"CCI",
-"CROWN CASTLE INC",
-0.06
-],
-[
-"CBOE",
-"CBOE GLOBAL MARKETS INC",
-0.06
-],
-[
-"DHI",
-"DR HORTON INC",
-0.06
-],
-[
-"WDAY",
-"WORKDAY INC CLASS A",
-0.06
-],
-[
-"GEHC",
-"GE HEALTHCARE TECHNOLOGY",
-0.06
-],
-[
-"BIIB",
-"BIOGEN INC",
-0.06
-],
-[
-"VMC",
-"VULCAN MATERIALS CO",
-0.06
-],
-[
-"PEG",
-"PUBLIC SERVICE ENTERPRISE GP",
 0.06
 ],
 [
@@ -1400,18 +1330,58 @@ null,
 0.06
 ],
 [
-"HIG",
-"HARTFORD INSURANCE GROUP INC",
+"OXY",
+"OCCIDENTAL PETROLEUM CORP",
 0.06
 ],
 [
-"PAYX",
-"PAYCHEX INC",
+"CIEN",
+"CIENA CORP",
 0.06
 ],
 [
-"ACGL",
-"ARCH CAPITAL GROUP LTD",
+"WEC",
+"WEC ENERGY GROUP INC",
+0.06
+],
+[
+"CBRE",
+"CBRE GROUP INC A",
+0.06
+],
+[
+"CBOE",
+"CBOE GLOBAL MARKETS INC",
+0.06
+],
+[
+"PEG",
+"PUBLIC SERVICE ENTERPRISE GP",
+0.06
+],
+[
+"GEHC",
+"GE HEALTHCARE TECHNOLOGY",
+0.06
+],
+[
+"DHI",
+"DR HORTON INC",
+0.06
+],
+[
+"OKTA",
+"OKTA INC",
+0.06
+],
+[
+"VMC",
+"VULCAN MATERIALS CO",
+0.06
+],
+[
+"P",
+"EVERPURE INC A",
 0.06
 ],
 [
@@ -1420,8 +1390,53 @@ null,
 0.06
 ],
 [
-"IBKR",
-"INTERACTIVE BROKERS GRO CL A",
+"PAYX",
+"PAYCHEX INC",
+0.06
+],
+[
+"CCL",
+"CARNIVAL CORP LTD",
+0.06
+],
+[
+"TER",
+"TERADYNE INC",
+0.06
+],
+[
+"CCI",
+"CROWN CASTLE INC",
+0.06
+],
+[
+"HIG",
+"HARTFORD INSURANCE GROUP INC",
+0.06
+],
+[
+"ACGL",
+"ARCH CAPITAL GROUP LTD",
+0.06
+],
+[
+"UAL",
+"UNITED AIRLINES HOLDINGS INC",
+0.06
+],
+[
+"WDAY",
+"WORKDAY INC CLASS A",
+0.06
+],
+[
+"RMD",
+"RESMED INC",
+0.05
+],
+[
+"EXR",
+"EXTRA SPACE STORAGE INC",
 0.05
 ],
 [
@@ -1430,8 +1445,18 @@ null,
 0.05
 ],
 [
-"CNC",
-"CENTENE CORP",
+"IBKR",
+"INTERACTIVE BROKERS GRO CL A",
+0.05
+],
+[
+"ODFL",
+"OLD DOMINION FREIGHT LINE",
+0.05
+],
+[
+"MCHP",
+"MICROCHIP TECHNOLOGY INC",
 0.05
 ],
 [
@@ -1445,93 +1470,8 @@ null,
 0.05
 ],
 [
-"P",
-"EVERPURE INC A",
-0.05
-],
-[
-"RMD",
-"RESMED INC",
-0.05
-],
-[
-"EXR",
-"EXTRA SPACE STORAGE INC",
-0.05
-],
-[
-"FISV",
-"FISERV INC",
-0.05
-],
-[
-"ADM",
-"ARCHER DANIELS MIDLAND CO",
-0.05
-],
-[
-"IRM",
-"IRON MOUNTAIN INC",
-0.05
-],
-[
-"TWLO",
-"TWILIO INC A",
-0.05
-],
-[
-"MCHP",
-"MICROCHIP TECHNOLOGY INC",
-0.05
-],
-[
-"EQT",
-"EQT CORP",
-0.05
-],
-[
-"NTRS",
-"NORTHERN TRUST CORP",
-0.05
-],
-[
-"ILMN",
-"ILLUMINA INC",
-0.05
-],
-[
-"HBAN",
-"HUNTINGTON BANCSHARES INC",
-0.05
-],
-[
-"STLD",
-"STEEL DYNAMICS INC",
-0.05
-],
-[
 "MLM",
 "MARTIN MARIETTA MATERIALS",
-0.05
-],
-[
-"MTB",
-"M + T BANK CORP",
-0.05
-],
-[
-"AEE",
-"AMEREN CORPORATION",
-0.05
-],
-[
-"ODFL",
-"OLD DOMINION FREIGHT LINE",
-0.05
-],
-[
-"ARES",
-"ARES MANAGEMENT CORP A",
 0.05
 ],
 [
@@ -1540,8 +1480,68 @@ null,
 0.05
 ],
 [
-"WSM",
-"WILLIAMS SONOMA INC",
+"CNC",
+"CENTENE CORP",
+0.05
+],
+[
+"PCG",
+"P G + E CORP",
+0.05
+],
+[
+"ADM",
+"ARCHER DANIELS MIDLAND CO",
+0.05
+],
+[
+"ILMN",
+"ILLUMINA INC",
+0.05
+],
+[
+"AEE",
+"AMEREN CORPORATION",
+0.05
+],
+[
+"IRM",
+"IRON MOUNTAIN INC",
+0.05
+],
+[
+"EQT",
+"EQT CORP",
+0.05
+],
+[
+"STLD",
+"STEEL DYNAMICS INC",
+0.05
+],
+[
+"TDY",
+"TELEDYNE TECHNOLOGIES INC",
+0.05
+],
+[
+"AWK",
+"AMERICAN WATER WORKS CO INC",
+0.05
+],
+[
+"ARES",
+"ARES MANAGEMENT CORP A",
+0.05
+],
+[
+"LH",
+"LABCORP HOLDINGS INC",
+0.05
+],
+[
+"NTRS",
+"NORTHERN TRUST CORP",
 0.05
 ],
 [
@@ -1555,38 +1555,8 @@ null,
 0.05
 ],
 [
-"DXCM",
-"DEXCOM INC",
-0.05
-],
-[
-"TDY",
-"TELEDYNE TECHNOLOGIES INC",
-0.05
-],
-[
-"LH",
-"LABCORP HOLDINGS INC",
-0.05
-],
-[
-"AWK",
-"AMERICAN WATER WORKS CO INC",
-0.05
-],
-[
-"OTIS",
-"OTIS WORLDWIDE CORP",
-0.05
-],
-[
-"ATO",
-"ATMOS ENERGY CORP",
-0.05
-],
-[
-"OKTA",
-"OKTA INC",
+"LYV",
+"LIVE NATION ENTERTAINMENT IN",
 0.05
 ],
 [
@@ -1595,8 +1565,18 @@ null,
 0.05
 ],
 [
-"COIN",
-"COINBASE GLOBAL INC CLASS A",
+"OTIS",
+"OTIS WORLDWIDE CORP",
+0.05
+],
+[
+"AXON",
+"AXON ENTERPRISE INC",
+0.05
+],
+[
+"MTB",
+"M + T BANK CORP",
 0.05
 ],
 [
@@ -1605,73 +1585,83 @@ null,
 0.05
 ],
 [
-"RJF",
-"RAYMOND JAMES FINANCIAL INC",
+"DGX",
+"QUEST DIAGNOSTICS INC",
 0.05
 ],
 [
-"PCG",
-"P G + E CORP",
+"EXPE",
+"EXPEDIA GROUP INC",
+0.05
+],
+[
+"EME",
+"EMCOR GROUP INC",
+0.05
+],
+[
+"DLTR",
+"DOLLAR TREE INC",
+0.05
+],
+[
+"VLTO",
+"VERALTO CORP",
+0.05
+],
+[
+"ATO",
+"ATMOS ENERGY CORP",
 0.05
 ],
 [
 "CINF",
 "CINCINNATI FINANCIAL CORP",
-0.04
+0.05
 ],
 [
-"EXPE",
-"EXPEDIA GROUP INC",
-0.04
+"HPQ",
+"HP INC",
+0.05
 ],
 [
-"DTE",
-"DTE ENERGY COMPANY",
-0.04
-],
-[
-"WST",
-"WEST PHARMACEUTICAL SERVICES",
-0.04
-],
-[
-"VLTO",
-"VERALTO CORP",
-0.04
-],
-[
-"DGX",
-"QUEST DIAGNOSTICS INC",
-0.04
-],
-[
-"DOV",
-"DOVER CORP",
-0.04
-],
-[
-"EME",
-"EMCOR GROUP INC",
-0.04
+"TWLO",
+"TWILIO INC A",
+0.05
 ],
 [
 "ULTA",
 "ULTA BEAUTY INC",
-0.04
+0.05
 ],
 [
-"LYV",
-"LIVE NATION ENTERTAINMENT IN",
-0.04
+"DTE",
+"DTE ENERGY COMPANY",
+0.05
 ],
 [
-"FLEX",
-"FLEX LTD",
-0.04
+"HBAN",
+"HUNTINGTON BANCSHARES INC",
+0.05
+],
+[
+"FISV",
+"FISERV INC",
+0.05
+],
+[
+"DOV",
+"DOVER CORP",
+0.05
 ],
 [
 "EL",
 "ESTEE LAUDER COMPANIES CL A",
+0.04
+],
+[
+"RJF",
+"RAYMOND JAMES FINANCIAL INC",
 0.04
 ],
 [
@@ -1680,28 +1670,8 @@ null,
 0.04
 ],
 [
-"VICI",
-"VICI PROPERTIES INC",
-0.04
-],
-[
-"CFG",
-"CITIZENS FINANCIAL GROUP",
-0.04
-],
-[
-"ON",
-"ON SEMICONDUCTOR",
-0.04
-],
-[
-"CPRT",
-"COPART INC",
-0.04
-],
-[
-"DLTR",
-"DOLLAR TREE INC",
+"DRI",
+"DARDEN RESTAURANTS INC",
 0.04
 ],
 [
@@ -1710,28 +1680,18 @@ null,
 0.04
 ],
 [
-"PPL",
-"PPL CORP",
+"VRSN",
+"VERISIGN INC",
 0.04
 ],
 [
-"TPR",
-"TAPESTRY INC",
+"FLEX",
+"FLEX LTD",
 0.04
 ],
 [
-"HAL",
-"HALLIBURTON CO",
-0.04
-],
-[
-"CHD",
-"CHURCH + DWIGHT CO INC",
-0.04
-],
-[
-"VRSK",
-"VERISK ANALYTICS INC",
+"DXCM",
+"DEXCOM INC",
 0.04
 ],
 [
@@ -1740,23 +1700,18 @@ null,
 0.04
 ],
 [
-"JBL",
-"JABIL INC",
+"VICI",
+"VICI PROPERTIES INC",
 0.04
 ],
 [
-"HPQ",
-"HP INC",
+"CHD",
+"CHURCH + DWIGHT CO INC",
 0.04
 ],
 [
-"DRI",
-"DARDEN RESTAURANTS INC",
-0.04
-],
-[
-"Q",
-"QNITY ELECTRONICS INC",
+"PPL",
+"PPL CORP",
 0.04
 ],
 [
@@ -1765,38 +1720,38 @@ null,
 0.04
 ],
 [
+"EXPD",
+"EXPEDITORS INTL WASH INC",
+0.04
+],
+[
+"HAL",
+"HALLIBURTON CO",
+0.04
+],
+[
+"VRSK",
+"VERISK ANALYTICS INC",
+0.04
+],
+[
 "HSY",
 "HERSHEY CO/THE",
 0.04
 ],
 [
-"VRSN",
-"VERISIGN INC",
+"ON",
+"ON SEMICONDUCTOR",
 0.04
 ],
 [
-"STE",
-"STERIS PLC",
+"JBL",
+"JABIL INC",
 0.04
 ],
 [
-"AXON",
-"AXON ENTERPRISE INC",
-0.04
-],
-[
-"RF",
-"REGIONS FINANCIAL CORP",
-0.04
-],
-[
-"PHM",
-"PULTEGROUP INC",
-0.04
-],
-[
-"EXPD",
-"EXPEDITORS INTL WASH INC",
+"WST",
+"WEST PHARMACEUTICAL SERVICES",
 0.04
 ],
 [
@@ -1805,13 +1760,98 @@ null,
 0.04
 ],
 [
+"TPR",
+"TAPESTRY INC",
+0.04
+],
+[
+"STE",
+"STERIS PLC",
+0.04
+],
+[
+"EIX",
+"EDISON INTERNATIONAL",
+0.04
+],
+[
+"CFG",
+"CITIZENS FINANCIAL GROUP",
+0.04
+],
+[
 "FE",
 "FIRSTENERGY CORP",
 0.04
 ],
 [
+"Q",
+"QNITY ELECTRONICS INC",
+0.04
+],
+[
+"PHM",
+"PULTEGROUP INC",
+0.04
+],
+[
+"CPRT",
+"COPART INC",
+0.04
+],
+[
 "VTRS",
 "VIATRIS INC",
+0.04
+],
+[
+"HUBB",
+"HUBBELL INC",
+0.04
+],
+[
+"XYL",
+"XYLEM INC",
+0.04
+],
+[
+"LUV",
+"SOUTHWEST AIRLINES CO",
+0.04
+],
+[
+"CDW",
+"CDW CORP/DE",
+0.04
+],
+[
+"WSM",
+"WILLIAMS SONOMA INC",
+0.04
+],
+[
+"RF",
+"REGIONS FINANCIAL CORP",
+0.04
+],
+[
+"FOXA",
+"FOX CORP CLASS A",
+0.04
+],
+[
+"FFIV",
+"F5 INC",
+0.04
+],
+[
+"CMS",
+"CMS ENERGY CORP",
+0.04
+],
+[
+"STZ",
+"CONSTELLATION BRANDS INC A",
 0.04
 ],
 [
@@ -1825,43 +1865,13 @@ null,
 0.04
 ],
 [
-"EIX",
-"EDISON INTERNATIONAL",
+"KHC",
+"KRAFT HEINZ CO/THE",
 0.04
 ],
 [
-"HUBB",
-"HUBBELL INC",
-0.04
-],
-[
-"SYF",
-"SYNCHRONY FINANCIAL",
-0.04
-],
-[
-"LUV",
-"SOUTHWEST AIRLINES CO",
-0.03
-],
-[
-"DOW",
-"DOW INC",
-0.03
-],
-[
-"XYL",
-"XYLEM INC",
-0.03
-],
-[
-"PFG",
-"PRINCIPAL FINANCIAL GROUP",
-0.03
-],
-[
-"GPN",
-"GLOBAL PAYMENTS INC",
+"IFF",
+"INTL FLAVORS + FRAGRANCES",
 0.03
 ],
 [
@@ -1870,63 +1880,8 @@ null,
 0.03
 ],
 [
-"FOXA",
-"FOX CORP CLASS A",
-0.03
-],
-[
-"EFX",
-"EQUIFAX INC",
-0.03
-],
-[
-"BR",
-"BROADRIDGE FINANCIAL SOLUTIO",
-0.03
-],
-[
-"CMS",
-"CMS ENERGY CORP",
-0.03
-],
-[
-"STZ",
-"CONSTELLATION BRANDS INC A",
-0.03
-],
-[
-"NI",
-"NISOURCE INC",
-0.03
-],
-[
-"IFF",
-"INTL FLAVORS + FRAGRANCES",
-0.03
-],
-[
-"DD",
-"DUPONT DE NEMOURS INC",
-0.03
-],
-[
-"PTC",
-"PTC INC",
-0.03
-],
-[
-"CDW",
-"CDW CORP/DE",
-0.03
-],
-[
-"KHC",
-"KRAFT HEINZ CO/THE",
-0.03
-],
-[
-"AMCR",
-"AMCOR PLC",
+"SN",
+"SHARKNINJA INC",
 0.03
 ],
 [
@@ -1935,8 +1890,53 @@ null,
 0.03
 ],
 [
+"DD",
+"DUPONT DE NEMOURS INC",
+0.03
+],
+[
+"NI",
+"NISOURCE INC",
+0.03
+],
+[
+"PFG",
+"PRINCIPAL FINANCIAL GROUP",
+0.03
+],
+[
+"SYF",
+"SYNCHRONY FINANCIAL",
+0.03
+],
+[
+"DOW",
+"DOW INC",
+0.03
+],
+[
+"PTC",
+"PTC INC",
+0.03
+],
+[
 "NRG",
 "NRG ENERGY INC",
+0.03
+],
+[
+"GPN",
+"GLOBAL PAYMENTS INC",
+0.03
+],
+[
+"EFX",
+"EQUIFAX INC",
+0.03
+],
+[
+"AMCR",
+"AMCOR PLC",
 0.03
 ],
 [
@@ -1945,23 +1945,13 @@ null,
 0.03
 ],
 [
-"INCY",
-"INCYTE CORP",
-0.03
-],
-[
 "ZBH",
 "ZIMMER BIOMET HOLDINGS INC",
 0.03
 ],
 [
-"EVRG",
-"EVERGY INC",
-0.03
-],
-[
-"SBAC",
-"SBA COMMUNICATIONS CORP",
+"BR",
+"BROADRIDGE FINANCIAL SOLUTIO",
 0.03
 ],
 [
@@ -1970,13 +1960,23 @@ null,
 0.03
 ],
 [
-"EXE",
-"EXPAND ENERGY CORP",
+"INCY",
+"INCYTE CORP",
 0.03
 ],
 [
-"FSLR",
-"FIRST SOLAR INC",
+"EVRG",
+"EVERGY INC",
+0.03
+],
+[
+"COIN",
+"COINBASE GLOBAL INC CLASS A",
+0.03
+],
+[
+"EXE",
+"EXPAND ENERGY CORP",
 0.03
 ],
 [
@@ -1985,18 +1985,8 @@ null,
 0.03
 ],
 [
-"SNA",
-"SNAP ON INC",
-0.03
-],
-[
-"KEY",
-"KEYCORP",
-0.03
-],
-[
-"SWKS",
-"SKYWORKS SOLUTIONS INC",
+"SBAC",
+"SBA COMMUNICATIONS CORP",
 0.03
 ],
 [
@@ -2005,8 +1995,13 @@ null,
 0.03
 ],
 [
-"IP",
-"INTERNATIONAL PAPER CO",
+"SNA",
+"SNAP ON INC",
+0.03
+],
+[
+"SWKS",
+"SKYWORKS SOLUTIONS INC",
 0.03
 ],
 [
@@ -2015,83 +2010,8 @@ null,
 0.03
 ],
 [
-"GIS",
-"GENERAL MILLS INC",
-0.03
-],
-[
 "J",
 "JACOBS SOLUTIONS INC",
-0.03
-],
-[
-"L",
-"LOEWS CORP",
-0.03
-],
-[
-"FFIV",
-"F5 INC",
-0.03
-],
-[
-"BALL",
-"BALL CORP",
-0.03
-],
-[
-"RVTY",
-"REVVITY INC",
-0.03
-],
-[
-"HST",
-"HOST HOTELS + RESORTS INC",
-0.03
-],
-[
-"ESS",
-"ESSEX PROPERTY TRUST INC",
-0.03
-],
-[
-"IEX",
-"IDEX CORP",
-0.03
-],
-[
-"SWK",
-"STANLEY BLACK + DECKER INC",
-0.03
-],
-[
-"WRB",
-"WR BERKLEY CORP",
-0.03
-],
-[
-"KIM",
-"KIMCO REALTY CORP",
-0.03
-],
-[
-"LDOS",
-"LEIDOS HOLDINGS INC",
-0.03
-],
-[
-"NDSN",
-"NORDSON CORP",
-0.03
-],
-[
-"GPC",
-"GENUINE PARTS CO",
-0.03
-],
-[
-"HAS",
-"HASBRO INC",
 0.03
 ],
 [
@@ -2100,18 +2020,78 @@ null,
 0.03
 ],
 [
+"L",
+"LOEWS CORP",
+0.03
+],
+[
+"GIS",
+"GENERAL MILLS INC",
+0.03
+],
+[
+"NDSN",
+"NORDSON CORP",
+0.03
+],
+[
+"ESS",
+"ESSEX PROPERTY TRUST INC",
+0.03
+],
+[
+"LDOS",
+"LEIDOS HOLDINGS INC",
+0.03
+],
+[
 "JBHT",
 "HUNT (JB) TRANSPRT SVCS INC",
 0.03
 ],
 [
-"LEN",
-"LENNAR CORP A",
+"HST",
+"HOST HOTELS + RESORTS INC",
 0.03
 ],
 [
-"MAS",
-"MASCO CORP",
+"RVTY",
+"REVVITY INC",
+0.03
+],
+[
+"BALL",
+"BALL CORP",
+0.03
+],
+[
+"IEX",
+"IDEX CORP",
+0.03
+],
+[
+"KEY",
+"KEYCORP",
+0.03
+],
+[
+"WRB",
+"WR BERKLEY CORP",
+0.03
+],
+[
+"GEN",
+"GEN DIGITAL INC",
+0.03
+],
+[
+"IP",
+"INTERNATIONAL PAPER CO",
+0.03
+],
+[
+"GPC",
+"GENUINE PARTS CO",
 0.03
 ],
 [
@@ -2120,23 +2100,58 @@ null,
 0.03
 ],
 [
-"GEN",
-"GEN DIGITAL INC",
-0.02
+"MAS",
+"MASCO CORP",
+0.03
 ],
 [
-"ALLE",
-"ALLEGION PLC",
-0.02
+"CHRW",
+"C.H. ROBINSON WORLDWIDE INC",
+0.03
+],
+[
+"KIM",
+"KIMCO REALTY CORP",
+0.03
+],
+[
+"CHTR",
+"CHARTER COMMUNICATIONS INC A",
+0.03
 ],
 [
 "TPL",
 "TEXAS PACIFIC LAND CORP",
-0.02
+0.03
+],
+[
+"SWK",
+"STANLEY BLACK + DECKER INC",
+0.03
+],
+[
+"ALLE",
+"ALLEGION PLC",
+0.03
 ],
 [
 "TYL",
 "TYLER TECHNOLOGIES INC",
+0.03
+],
+[
+"FSLR",
+"FIRST SOLAR INC",
+0.03
+],
+[
+"HAS",
+"HASBRO INC",
+0.03
+],
+[
+"APA",
+"APA CORP",
 0.02
 ],
 [
@@ -2145,178 +2160,8 @@ null,
 0.02
 ],
 [
-"FICO",
-"FAIR ISAAC CORP",
-0.02
-],
-[
-"LYB",
-"LYONDELLBASELL INDU CL A",
-0.02
-],
-[
-"SMCI",
-"SUPER MICRO COMPUTER INC",
-0.02
-],
-[
-"APA",
-"APA CORP",
-0.02
-],
-[
-"BG",
-"BUNGE GLOBAL SA",
-0.02
-],
-[
-"FDXF",
-"FEDEX FREIGHT HOLDING CO",
-0.02
-],
-[
-"NVR",
-"NVR INC",
-0.02
-],
-[
 "ZBRA",
 "ZEBRA TECHNOLOGIES CORP CL A",
-0.02
-],
-[
-"CHRW",
-"C.H. ROBINSON WORLDWIDE INC",
-0.02
-],
-[
-"TXT",
-"TEXTRON INC",
-0.02
-],
-[
-"RL",
-"RALPH LAUREN CORP",
-0.02
-],
-[
-"EG",
-"EVEREST GROUP LTD",
-0.02
-],
-[
-"CHTR",
-"CHARTER COMMUNICATIONS INC A",
-0.02
-],
-[
-"WY",
-"WEYERHAEUSER CO",
-0.02
-],
-[
-"FIS",
-"FIDELITY NATIONAL INFO SERV",
-0.02
-],
-[
-"INVH",
-"INVITATION HOMES INC",
-0.02
-],
-[
-"AVY",
-"AVERY DENNISON CORP",
-0.02
-],
-[
-"ECHO",
-"ECHOSTAR CORP A",
-0.02
-],
-[
-"RDDT",
-"REDDIT INC CL A",
-0.02
-],
-[
-"GDDY",
-"GODADDY INC CLASS A",
-0.02
-],
-[
-"SJM",
-"JM SMUCKER CO/THE",
-0.02
-],
-[
-"DOC",
-"HEALTHPEAK PROPERTIES INC",
-0.02
-],
-[
-"MAA",
-"MID AMERICA APARTMENT COMM",
-0.02
-],
-[
-"BAX",
-"BAXTER INTERNATIONAL INC",
-0.02
-],
-[
-"SOLV",
-"SOLVENTUM CORP",
-0.02
-],
-[
-"CLX",
-"CLOROX COMPANY",
-0.02
-],
-[
-"PNW",
-"PINNACLE WEST CAPITAL",
-0.02
-],
-[
-"IVZ",
-"INVESCO LTD",
-0.02
-],
-[
-"TRMB",
-"TRIMBLE INC",
-0.02
-],
-[
-"GL",
-"GLOBE LIFE INC",
-0.02
-],
-[
-"REG",
-"REGENCY CENTERS CORP",
-0.02
-],
-[
-"JKHY",
-"JACK HENRY + ASSOCIATES INC",
-0.02
-],
-[
-"COO",
-"COOPER COS INC/THE",
-0.02
-],
-[
-"CSGP",
-"COSTAR GROUP INC",
-0.02
-],
-[
-"HII",
-"HUNTINGTON INGALLS INDUSTRIE",
 0.02
 ],
 [
@@ -2325,8 +2170,143 @@ null,
 0.02
 ],
 [
-"DECK",
-"DECKERS OUTDOOR CORP",
+"FDXF",
+"FEDEX FREIGHT HOLDING CO",
+0.02
+],
+[
+"LEN",
+"LENNAR CORP A",
+0.02
+],
+[
+"RL",
+"RALPH LAUREN CORP",
+0.02
+],
+[
+"INVH",
+"INVITATION HOMES INC",
+0.02
+],
+[
+"RKT",
+"ROCKET COS INC CLASS A",
+0.02
+],
+[
+"EG",
+"EVEREST GROUP LTD",
+0.02
+],
+[
+"SJM",
+"JM SMUCKER CO/THE",
+0.02
+],
+[
+"WY",
+"WEYERHAEUSER CO",
+0.02
+],
+[
+"NVR",
+"NVR INC",
+0.02
+],
+[
+"LYB",
+"LYONDELLBASELL INDU CL A",
+0.02
+],
+[
+"DOC",
+"HEALTHPEAK PROPERTIES INC",
+0.02
+],
+[
+"BG",
+"BUNGE GLOBAL SA",
+0.02
+],
+[
+"RDDT",
+"REDDIT INC CL A",
+0.02
+],
+[
+"TXT",
+"TEXTRON INC",
+0.02
+],
+[
+"FICO",
+"FAIR ISAAC CORP",
+0.02
+],
+[
+"AVY",
+"AVERY DENNISON CORP",
+0.02
+],
+[
+"SMCI",
+"SUPER MICRO COMPUTER INC",
+0.02
+],
+[
+"BAX",
+"BAXTER INTERNATIONAL INC",
+0.02
+],
+[
+"MAA",
+"MID AMERICA APARTMENT COMM",
+0.02
+],
+[
+"CLX",
+"CLOROX COMPANY",
+0.02
+],
+[
+"FIS",
+"FIDELITY NATIONAL INFO SERV",
+0.02
+],
+[
+"CSGP",
+"COSTAR GROUP INC",
+0.02
+],
+[
+"GNRC",
+"GENERAC HOLDINGS INC",
+0.02
+],
+[
+"IVZ",
+"INVESCO LTD",
+0.02
+],
+[
+"PNW",
+"PINNACLE WEST CAPITAL",
+0.02
+],
+[
+"GDDY",
+"GODADDY INC CLASS A",
+0.02
+],
+[
+"TRMB",
+"TRIMBLE INC",
+0.02
+],
+[
+"REG",
+"REGENCY CENTERS CORP",
 0.02
 ],
 [
@@ -2335,8 +2315,33 @@ null,
 0.02
 ],
 [
+"SOLV",
+"SOLVENTUM CORP",
+0.02
+],
+[
+"ECHO",
+"ECHOSTAR CORP A",
+0.02
+],
+[
+"JKHY",
+"JACK HENRY + ASSOCIATES INC",
+0.02
+],
+[
+"HII",
+"HUNTINGTON INGALLS INDUSTRIE",
+0.02
+],
+[
 "TKO",
 "TKO GROUP HOLDINGS INC",
+0.02
+],
+[
+"COO",
+"COOPER COS INC/THE",
 0.02
 ],
 [
@@ -2345,8 +2350,43 @@ null,
 0.02
 ],
 [
+"DPZ",
+"DOMINO S PIZZA INC",
+0.02
+],
+[
 "FDS",
 "FACTSET RESEARCH SYSTEMS INC",
+0.02
+],
+[
+"GL",
+"GLOBE LIFE INC",
+0.02
+],
+[
+"LII",
+"LENNOX INTERNATIONAL INC",
+0.02
+],
+[
+"PNR",
+"PENTAIR PLC",
+0.02
+],
+[
+"ROL",
+"ROLLINS INC",
+0.02
+],
+[
+"DECK",
+"DECKERS OUTDOOR CORP",
+0.02
+],
+[
+"UDR",
+"UDR INC",
 0.02
 ],
 [
@@ -2360,63 +2400,8 @@ null,
 0.02
 ],
 [
-null,
-"BIO TECHNE CORP",
-0.02
-],
-[
-"ROL",
-"ROLLINS INC",
-0.02
-],
-[
-"PNR",
-"PENTAIR PLC",
-0.02
-],
-[
-"ALB",
-"ALBEMARLE CORP",
-0.02
-],
-[
-"LII",
-"LENNOX INTERNATIONAL INC",
-0.02
-],
-[
-"DPZ",
-"DOMINO S PIZZA INC",
-0.02
-],
-[
-"UDR",
-"UDR INC",
-0.02
-],
-[
-null,
-"AES CORP",
-0.02
-],
-[
-"GNRC",
-"GENERAC HOLDINGS INC",
-0.02
-],
-[
-"BEN",
-"FRANKLIN TEMPLETON INC",
-0.02
-],
-[
-"LVS",
-"LAS VEGAS SANDS CORP",
-0.02
-],
-[
-"PODD",
-"INSULET CORP",
+"CPT",
+"CAMDEN PROPERTY TRUST",
 0.02
 ],
 [
@@ -2425,13 +2410,13 @@ null,
 0.02
 ],
 [
-"UHS",
-"UNIVERSAL HEALTH SERVICES B",
+"ALB",
+"ALBEMARLE CORP",
 0.02
 ],
 [
-"CPT",
-"CAMDEN PROPERTY TRUST",
+"BEN",
+"FRANKLIN TEMPLETON INC",
 0.02
 ],
 [
@@ -2440,13 +2425,23 @@ null,
 0.02
 ],
 [
-"FRT",
-"FEDERAL REALTY INVS TRUST",
+"LVS",
+"LAS VEGAS SANDS CORP",
 0.01
 ],
 [
-"HSIC",
-"HENRY SCHEIN INC",
+"PODD",
+"INSULET CORP",
+0.01
+],
+[
+"UHS",
+"UNIVERSAL HEALTH SERVICES B",
+0.01
+],
+[
+"FRT",
+"FEDERAL REALTY INVS TRUST",
 0.01
 ],
 [
@@ -2460,13 +2455,13 @@ null,
 0.01
 ],
 [
-"APTV",
-"APTIV PLC",
+"HSIC",
+"HENRY SCHEIN INC",
 0.01
 ],
 [
-"MOS",
-"MOSAIC CO/THE",
+"APTV",
+"APTIV PLC",
 0.01
 ],
 [
@@ -2475,13 +2470,18 @@ null,
 0.01
 ],
 [
-"ARE",
-"ALEXANDRIA REAL ESTATE EQUIT",
+"ERIE",
+"ERIE INDEMNITY COMPANY CL A",
 0.01
 ],
 [
-"ERIE",
-"ERIE INDEMNITY COMPANY CL A",
+"MOS",
+"MOSAIC CO/THE",
+0.01
+],
+[
+"ARE",
+"ALEXANDRIA REAL ESTATE EQUIT",
 0.01
 ],
 [
@@ -2495,13 +2495,13 @@ null,
 0.01
 ],
 [
-"DVA",
-"DAVITA INC",
+"MGM",
+"MGM RESORTS INTERNATIONAL",
 0.01
 ],
 [
-"MGM",
-"MGM RESORTS INTERNATIONAL",
+"DVA",
+"DAVITA INC",
 0.01
 ],
 [
@@ -2510,13 +2510,13 @@ null,
 0.01
 ],
 [
-"SKYD",
-"SKYDANCE CORP",
+"NWS",
+"NEWS CORP CLASS B",
 0.01
 ],
 [
-"NWS",
-"NEWS CORP CLASS B",
+"SKYD",
+"SKYDANCE CORP",
 0.01
 ],
 [
