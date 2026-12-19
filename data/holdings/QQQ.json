@@ -145,13 +145,13 @@
 0.85
 ],
 [
-"QCOM",
-"QUALCOMM Inc",
+"ADI",
+"Analog Devices Inc",
 0.83
 ],
 [
-"ADI",
-"Analog Devices Inc",
+"QCOM",
+"QUALCOMM Inc",
 0.83
 ],
 [
@@ -165,13 +165,13 @@
 0.68
 ],
 [
-"MRVL",
-"Marvell Technology Inc",
+"STX",
+"Seagate Technology Holdings PLC",
 0.62
 ],
 [
-"STX",
-"Seagate Technology Holdings PLC",
+"MRVL",
+"Marvell Technology Inc",
 0.62
 ],
 [
@@ -240,11 +240,6 @@
 0.44
 ],
 [
-"CEG",
-"Constellation Energy Corp",
-0.42
-],
-[
 "CTAS",
 "Cintas Corp",
 0.42
@@ -252,6 +247,11 @@
 [
 "CMCSA",
 "Comcast Corp",
+0.42
+],
+[
+"CEG",
+"Constellation Energy Corp",
 0.42
 ],
 [
@@ -280,6 +280,11 @@
 0.38
 ],
 [
+"ARM",
+"ARM Holdings PLC",
+0.36
+],
+[
 "MELI",
 "MercadoLibre Inc",
 0.36
@@ -290,18 +295,13 @@
 0.36
 ],
 [
-"ARM",
-"ARM Holdings PLC",
-0.36
+"ORLY",
+"O'Reilly Automotive Inc",
+0.35
 ],
 [
 "INTU",
 "Intuit Inc",
-0.35
-],
-[
-"ORLY",
-"O'Reilly Automotive Inc",
 0.35
 ],
 [
@@ -310,8 +310,13 @@
 0.34
 ],
 [
-"DASH",
-"DoorDash Inc",
+"MPWR",
+"Monolithic Power Systems Inc",
+0.32
+],
+[
+"ROST",
+"Ross Stores Inc",
 0.32
 ],
 [
@@ -320,18 +325,13 @@
 0.32
 ],
 [
-"MPWR",
-"Monolithic Power Systems Inc",
+"DASH",
+"DoorDash Inc",
 0.32
 ],
 [
 "NXPI",
 "NXP Semiconductors NV",
-0.32
-],
-[
-"ROST",
-"Ross Stores Inc",
 0.32
 ],
 [
@@ -345,13 +345,13 @@
 0.28
 ],
 [
-"PCAR",
-"PACCAR Inc",
+"PDD",
+"PDD Holdings Inc",
 0.27
 ],
 [
-"PDD",
-"PDD Holdings Inc",
+"PCAR",
+"PACCAR Inc",
 0.27
 ],
 [
@@ -365,6 +365,11 @@
 0.25
 ],
 [
+"ADSK",
+"Autodesk Inc",
+0.24
+],
+[
 "LITE",
 "Lumentum Holdings Inc",
 0.24
@@ -375,28 +380,23 @@
 0.24
 ],
 [
-"CCEP",
-"Coca-Cola Europacific Partners PLC",
-0.24
-],
-[
-"ADSK",
-"Autodesk Inc",
-0.24
-],
-[
 "PYPL",
 "PayPal Holdings Inc",
 0.24
 ],
 [
-"BKR",
-"Baker Hughes Co",
-0.23
+"CCEP",
+"Coca-Cola Europacific Partners PLC",
+0.24
 ],
 [
 "XEL",
 "Xcel Energy Inc",
+0.23
+],
+[
+"BKR",
+"Baker Hughes Co",
 0.23
 ],
 [
@@ -415,13 +415,13 @@
 0.22
 ],
 [
-"TTWO",
-"Take-Two Interactive Software Inc",
+"FER",
+"Ferrovial NV",
 0.21
 ],
 [
-"FER",
-"Ferrovial NV",
+"TTWO",
+"Take-Two Interactive Software Inc",
 0.21
 ],
 [
@@ -433,11 +433,6 @@
 "PAYX",
 "Paychex Inc",
 0.19
-],
-[
-"GEHC",
-"GE HealthCare Technologies Inc",
-0.18
 ],
 [
 "ALAB",
@@ -455,18 +450,23 @@
 0.18
 ],
 [
+"GEHC",
+"GE HealthCare Technologies Inc",
+0.18
+],
+[
 "MCHP",
 "Microchip Technology Inc",
 0.16
 ],
 [
-"RKLB",
-"Rocket Lab Corp",
+"WDAY",
+"Workday Inc",
 0.16
 ],
 [
-"WDAY",
-"Workday Inc",
+"RKLB",
+"Rocket Lab Corp",
 0.16
 ],
 [
@@ -480,11 +480,6 @@
 0.14
 ],
 [
-null,
-"CME E-Mini NASDAQ 100 Index Future",
-0.13
-],
-[
 "AXON",
 "Axon Enterprise Inc",
 0.13
@@ -492,6 +487,11 @@ null,
 [
 "CPRT",
 "Copart Inc",
+0.13
+],
+[
+null,
+"CME E-Mini NASDAQ 100 Index Future",
 0.13
 ],
 [
