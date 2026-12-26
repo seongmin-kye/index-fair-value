@@ -145,13 +145,13 @@
 0.85
 ],
 [
-"ADI",
-"Analog Devices Inc",
+"QCOM",
+"QUALCOMM Inc",
 0.83
 ],
 [
-"QCOM",
-"QUALCOMM Inc",
+"ADI",
+"Analog Devices Inc",
 0.83
 ],
 [
@@ -185,13 +185,13 @@
 0.6
 ],
 [
-"ASML",
-"ASML Holding NV",
+"SBUX",
+"Starbucks Corp",
 0.58
 ],
 [
-"SBUX",
-"Starbucks Corp",
+"ASML",
+"ASML Holding NV",
 0.58
 ],
 [
@@ -205,13 +205,13 @@
 0.56
 ],
 [
-"MAR",
-"Marriott International Inc/MD",
+"BKNG",
+"Booking Holdings Inc",
 0.52
 ],
 [
-"BKNG",
-"Booking Holdings Inc",
+"MAR",
+"Marriott International Inc/MD",
 0.52
 ],
 [
@@ -240,6 +240,11 @@
 0.44
 ],
 [
+"CEG",
+"Constellation Energy Corp",
+0.42
+],
+[
 "CTAS",
 "Cintas Corp",
 0.42
@@ -247,11 +252,6 @@
 [
 "CMCSA",
 "Comcast Corp",
-0.42
-],
-[
-"CEG",
-"Constellation Energy Corp",
 0.42
 ],
 [
@@ -280,6 +280,11 @@
 0.38
 ],
 [
+"ABNB",
+"Airbnb Inc",
+0.36
+],
+[
 "ARM",
 "ARM Holdings PLC",
 0.36
@@ -287,11 +292,6 @@
 [
 "MELI",
 "MercadoLibre Inc",
-0.36
-],
-[
-"ABNB",
-"Airbnb Inc",
 0.36
 ],
 [
@@ -310,23 +310,23 @@
 0.34
 ],
 [
-"MPWR",
-"Monolithic Power Systems Inc",
-0.32
-],
-[
-"ROST",
-"Ross Stores Inc",
-0.32
-],
-[
 "AEP",
 "American Electric Power Co Inc",
 0.32
 ],
 [
+"MPWR",
+"Monolithic Power Systems Inc",
+0.32
+],
+[
 "DASH",
 "DoorDash Inc",
+0.32
+],
+[
+"ROST",
+"Ross Stores Inc",
 0.32
 ],
 [
@@ -370,18 +370,13 @@
 0.24
 ],
 [
-"LITE",
-"Lumentum Holdings Inc",
-0.24
-],
-[
 "FANG",
 "Diamondback Energy Inc",
 0.24
 ],
 [
-"PYPL",
-"PayPal Holdings Inc",
+"LITE",
+"Lumentum Holdings Inc",
 0.24
 ],
 [
@@ -390,14 +385,24 @@
 0.24
 ],
 [
-"XEL",
-"Xcel Energy Inc",
-0.23
+"PYPL",
+"PayPal Holdings Inc",
+0.24
 ],
 [
 "BKR",
 "Baker Hughes Co",
 0.23
+],
+[
+"XEL",
+"Xcel Energy Inc",
+0.23
+],
+[
+"ROP",
+"Roper Technologies Inc",
+0.22
 ],
 [
 "EXC",
@@ -410,9 +415,9 @@
 0.22
 ],
 [
-"ROP",
-"Roper Technologies Inc",
-0.22
+"TTWO",
+"Take-Two Interactive Software Inc",
+0.21
 ],
 [
 "FER",
@@ -420,9 +425,9 @@
 0.21
 ],
 [
-"TTWO",
-"Take-Two Interactive Software Inc",
-0.21
+"PAYX",
+"Paychex Inc",
+0.19
 ],
 [
 "TRI",
@@ -430,23 +435,8 @@
 0.19
 ],
 [
-"PAYX",
-"Paychex Inc",
-0.19
-],
-[
-"ALAB",
-"Astera Labs Inc",
-0.18
-],
-[
 "ODFL",
 "Old Dominion Freight Line Inc",
-0.18
-],
-[
-"TER",
-"Teradyne Inc",
 0.18
 ],
 [
@@ -455,13 +445,23 @@
 0.18
 ],
 [
-"MCHP",
-"Microchip Technology Inc",
-0.16
+"ALAB",
+"Astera Labs Inc",
+0.18
+],
+[
+"TER",
+"Teradyne Inc",
+0.18
 ],
 [
 "WDAY",
 "Workday Inc",
+0.16
+],
+[
+"MCHP",
+"Microchip Technology Inc",
 0.16
 ],
 [
@@ -480,11 +480,6 @@
 0.14
 ],
 [
-"AXON",
-"Axon Enterprise Inc",
-0.13
-],
-[
 "CPRT",
 "Copart Inc",
 0.13
@@ -492,6 +487,11 @@
 [
 null,
 "CME E-Mini NASDAQ 100 Index Future",
+0.13
+],
+[
+"AXON",
+"Axon Enterprise Inc",
 0.13
 ],
 [
